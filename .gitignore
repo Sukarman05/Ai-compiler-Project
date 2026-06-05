@@ -1,0 +1,27 @@
+# Python / Backend
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+.venv/
+venv/
+env/
+
+# Node.js / Frontend
+app/frontend/node_modules/
+app/frontend/.next/
+app/frontend/out/
+app/frontend/build/
+app/frontend/.env*.local
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Docker
+.docker/
+
+# IDEs and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,26 @@
+{
+  "real_products": [
+    "Build a CRM with login, contacts, dashboard, role-based access, and premium plan with payments. Admins can see analytics.",
+    "Build a HRMS with employee directory, leave management, payroll processing, and manager approvals.",
+    "Build a Project Management tool with boards, tasks, assignees, due dates, and real-time activity feed. Must have guest access.",
+    "Build an Inventory Management system tracking stock levels, suppliers, purchase orders, and low-stock alerts.",
+    "Build a Learning Platform where instructors can upload courses, students can enroll, and progress is tracked with certificates.",
+    "Build a Booking System for a clinic with doctors' availability, patient appointments, SMS reminders, and billing.",
+    "Build a Subscription SaaS for SEO analytics with three tiers (Basic, Pro, Enterprise), usage limits, and Stripe integration.",
+    "Build a Marketplace for freelancers. Clients post jobs, freelancers bid, platform takes 10% commission via escrow.",
+    "Build a Hospital Management app with inpatient tracking, pharmacy inventory, lab results integration, and discharge summaries.",
+    "Build a Helpdesk ticketing system with SLA tracking, agent assignments, priority levels, and customer self-service portal."
+  ],
+  "edge_cases": [
+    "Build a business app",
+    "Build an app where users can login but nobody can register.",
+    "Build a CRM but without any database or storage.",
+    "Build a social network where admins can do everything but there are no roles defined.",
+    "I need a dashboard.",
+    "Make a marketplace but buyers and sellers are the exact same entity and pay themselves.",
+    "Build a system with a user profile page, but the API only returns stock quotes.",
+    "Build an inventory app where products have no name, price, or ID.",
+    "Make an app that has a payment page, but it doesn't mention what is being paid for or who receives it.",
+    "Build a project manager where tasks belong to projects, but projects cannot exist."
+  ]
+}
